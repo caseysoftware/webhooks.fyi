@@ -56,6 +56,6 @@ Describing webhooks is a separate problem from delivering them. [OpenAPI 3.1](ht
 
 ## REST Hooks
 
-REST Hooks are an initiative ran by Zapier ran from 2013 to 2017. Their goal was to create a collection of patterns for treating webhooks like subscriptions with a [minimum implementation walkthrough](http://resthooks.org/docs/). 
+REST Hooks are an initiative ran by Zapier ran from 2013 to 2017. Their goal was to create a collection of patterns for treating webhooks like subscriptions with a [minimum implementation walkthrough](https://github.com/zapier/resthooks/blob/master/posts/docs.md). 
 
 [Learn More >](https://github.com/zapier/resthooks)

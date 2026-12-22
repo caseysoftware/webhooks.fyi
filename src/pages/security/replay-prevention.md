@@ -18,7 +18,7 @@ description: Learn how webhook providers leverage signed timestamps to mitigate 
 ---
 * **Examples**
 * - [8x8](https://developer.8x8.com/contactcenter/docs/verify-webhook-callbacks)
-  - [Calendly](https://developer.calendly.com/api-docs/ZG9jOjM2MzE2MDM4-webhook-signatures)
+  - [Calendly](https://developer.calendly.com/docs/webhooks/overview#verify-the-signature)
   - [Slack](/webhook-directory/slack)
   - [Stripe](/webhook-directory/stripe)
   - [Zoom](/webhook-directory/zoom)
@@ -29,7 +29,7 @@ description: Learn how webhook providers leverage signed timestamps to mitigate 
 {% /table %}
 ---
 
-Many webhook vendors use hashing and encryption to add security beyond authentication and message integrity. By combining message integrity with timestamps, providers offer a way to validate when calls are made and mitigate replay attacks. In our research, we saw the use of timestamps in conjunction with [HMAC](/security/hmac) — i.e. [Calendly](https://developer.calendly.com/api-docs/ZG9jOjM2MzE2MDM4-webhook-signatures), [Stripe](/webhook-directory/stripe), and [Slack](/webhook-directory/slack), [asymmetric signatures](/security/asymmetric-key-signatures) — [PayPal](https://developer.paypal.com/api/rest/webhooks/rest/), and [JWT/JWK/OAuth](/security/jwt-jwk-oauth2) — [8x8](https://developer.8x8.com/contactcenter/docs/verify-webhook-callbacks) and [Plaid](https://plaid.com/docs/api/webhooks/webhook-verification/). Timestamp generation and validation takes the following steps:
+Many webhook vendors use hashing and encryption to add security beyond authentication and message integrity. By combining message integrity with timestamps, providers offer a way to validate when calls are made and mitigate replay attacks. In our research, we saw the use of timestamps in conjunction with [HMAC](/security/hmac) — i.e. [Calendly](https://developer.calendly.com/docs/webhooks/overview#verify-the-signature), [Stripe](/webhook-directory/stripe), and [Slack](/webhook-directory/slack), [asymmetric signatures](/security/asymmetric-key-signatures) — [PayPal](https://developer.paypal.com/api/rest/webhooks/rest/), and [JWT/JWK/OAuth](/security/jwt-jwk-oauth2) — [8x8](https://developer.8x8.com/contactcenter/docs/verify-webhook-callbacks) and [Plaid](https://plaid.com/docs/api/webhooks/webhook-verification/). Timestamp generation and validation takes the following steps:
 
 On webhook requests, the provider:
 
@@ -107,4 +107,4 @@ The webhook listener receives the request and:
 
 - A timestamp tells you when the request was *signed*, not when the event happened. Stripe [generates a new timestamp and signature for each retry](https://docs.stripe.com/webhooks#preventing-replay-attacks), so a retried event still passes a 5-minute window. See [Retries and Timeouts](/ops-experience/retries).
 
-- Some webhook providers — like [8x8](https://developer.8x8.com/contactcenter/docs/verify-webhook-callbacks), [PayPal](https://developer.paypal.com/api/rest/webhooks/rest/), [GitHub](/webhook-directory/github) (`X-GitHub-Delivery`), and [Standard Webhooks](/learn-more/standards#standard-webhooks) implementations (`webhook-id`) — also send unique ids per webhook notification. Rejecting IDs you've already processed blocks replays even inside the tolerance window, and Mailgun suggests [caching each webhook's `token`](https://documentation.mailgun.com/docs/mailgun/user-manual/events/webhooks) for the same reason. This requires consumers to store and keep track of webhook ids previously processed — see [Idempotency and Duplicate Events](/ops-experience/idempotency).
+- Some webhook providers — like [8x8](https://developer.8x8.com/contactcenter/docs/verify-webhook-callbacks), [PayPal](https://developer.paypal.com/api/rest/webhooks/rest/), [GitHub](/webhook-directory/github) (`X-GitHub-Delivery`), and [Standard Webhooks](/learn-more/standards#standard-webhooks) implementations (`webhook-id`) — also send unique ids per webhook notification. Rejecting IDs you've already processed blocks replays even inside the tolerance window, and Mailgun suggests [caching each webhook's `token`](https://documentation.mailgun.com/docs/mailgun/user-manual/webhooks/securing-webhooks) for the same reason. This requires consumers to store and keep track of webhook ids previously processed — see [Idempotency and Duplicate Events](/ops-experience/idempotency).
