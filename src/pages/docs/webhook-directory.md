@@ -19,19 +19,19 @@ Each column links to the topic it measures. **Hash Algorithm** and **Encode** de
   {% webhook-entry provider="BambooHR" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://documentation.bamboohr.com/docs/webhooks" /%}
   {% webhook-entry provider="BigCommerce" hash="sha256" encode="base64" rotation="❌" versioning="✅" timestamp="✅" link="https://docs.bigcommerce.com/developer/docs/integrations/webhooks/https" /%}
   {% webhook-entry provider="Bitbucket" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://confluence.atlassian.com/bitbucketserver/manage-webhooks-938025878.html#Managewebhooks-webhooksecrets" /%}
-  {% webhook-entry provider="Bolt" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://help.bolt.com/developers/guides/webhooks/hook-verification/" /%}
+  {% webhook-entry provider="Bolt" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://help.boltapp.com/developers/webhooks/hook-verification/" /%}
   {% webhook-entry provider="Box" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://developer.box.com/guides/webhooks/v2/signatures-v2/" /%}
-  {% webhook-entry provider="Brex" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://developer.brex.com/docs/webhooks/" /%}
+  {% webhook-entry provider="Brex" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://developer.brex.com/guides/webhooks" /%}
   {% webhook-entry provider="Buildkite" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://buildkite.com/docs/apis/webhooks" /%}
-  {% webhook-entry provider="Calendly" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://developer.calendly.com/api-docs/ZG9jOjM2MzE2MDM4-webhook-signatures" /%}
-  {% webhook-entry provider="Castle" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://docs.castle.io/docs/subscribe-to-webhooks" /%}
+  {% webhook-entry provider="Calendly" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://developer.calendly.com/docs/webhooks/overview#verify-the-signature" /%}
+  {% webhook-entry provider="Castle" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://castle.io/docs/webhooks" /%}
   {% webhook-entry provider="Checkout.com" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://www.checkout.com/docs/developer-resources/event-notifications/receive-webhooks" /%}
   {% webhook-entry provider="CircleCI" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="❌" link="https://circleci.com/docs/2.0/webhooks/" /%}
   {% webhook-entry provider="Clerk" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://clerk.com/docs/guides/development/webhooks/overview" /%}
   {% webhook-entry provider="Coinbase" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://docs.cloud.coinbase.com/commerce/docs/webhooks-security" /%}
   {% webhook-entry provider="ConfigCat" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://configcat.com/docs/advanced/notifications-webhooks/#verifying-webhook-requests" /%}
   {% webhook-entry provider="Contentful" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://www.contentful.com/developers/docs/concepts/webhooks/" /%}
-  {% webhook-entry provider="Convoy" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="✅" link="https://getconvoy.io/docs/manual/sources#http-ingestion" /%}
+  {% webhook-entry provider="Convoy" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="✅" link="https://www.getconvoy.io/docs/product-manual/sources#http-ingestion" /%}
   {% webhook-entry provider="Discord" hash="ed25519" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://docs.discord.com/developers/interactions/overview" /%}
   {% webhook-entry provider="DocuSign" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="❌" link="https://developers.docusign.com/platform/webhooks/connect/hmac/" /%}
   {% webhook-entry provider="Dropbox" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://www.dropbox.com/developers/reference/webhooks" /%}
@@ -39,7 +39,7 @@ Each column links to the topic it measures. **Hash Algorithm** and **Encode** de
   {% webhook-entry provider="Facebook Messenger" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://developers.facebook.com/docs/messenger-platform/webhooks" /%}
   {% webhook-entry provider="FastSpring" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://developer.fastspring.com/docs/webhooks-overview" /%}
   {% webhook-entry provider="Fivetran" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://fivetran.com/docs/developer-resources/webhooks" /%}
-  {% webhook-entry provider="Frame.io" hash="sha256" encode="base64" rotation="❌" versioning="✅" timestamp="✅" link="https://developer.frame.io/docs/automations-webhooks/webhooks-overview" /%}
+  {% webhook-entry provider="Frame.io" hash="sha256" encode="base64" rotation="❌" versioning="✅" timestamp="✅" link="https://developer.frame.io/platform/docs/guides/webhooks" /%}
   {% webhook-entry provider="Front" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="✅" link="https://dev.frontapp.com/docs/application-webhooks" /%}
   {% webhook-entry provider="GitHub" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="/webhook-directory/github" /%}
   {% webhook-entry provider="GitLab" hash="sha256" encode="base64" rotation="❌" versioning="✅" timestamp="✅" link="https://docs.gitlab.com/user/project/integrations/webhooks/" /%}
@@ -62,7 +62,7 @@ Each column links to the topic it measures. **Hash Algorithm** and **Encode** de
   {% webhook-entry provider="Linear" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://linear.app/developers/webhooks" /%}
   {% webhook-entry provider="Lob" hash="sha256" encode="hex" rotation="❌" versioning="✅" timestamp="✅" link="https://help.lob.com/print-and-mail/getting-data-and-results/using-webhooks#security-9" /%}
   {% webhook-entry provider="Mailchimp" hash="sha1" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://mailchimp.com/developer/transactional/guides/track-respond-activity-webhooks/#authenticating-webhook-requests" /%}
-  {% webhook-entry provider="Mailgun" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://documentation.mailgun.com/docs/mailgun/user-manual/events/webhooks" /%}
+  {% webhook-entry provider="Mailgun" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://documentation.mailgun.com/docs/mailgun/user-manual/webhooks/securing-webhooks" /%}
   {% webhook-entry provider="MakePlans" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://developer.makeplans.com/#webhooks" /%}
   {% webhook-entry provider="Maxio Chargify" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://maxio-chargify.zendesk.com/hc/en-us/articles/5405357509645-Webhooks-Reference#webhook-signature" /%}
   {% webhook-entry provider="Microsoft Teams" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="❌" link="https://docs.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/add-outgoing-webhook?tabs=verifyhmactoken%2Cdotnet" /%}

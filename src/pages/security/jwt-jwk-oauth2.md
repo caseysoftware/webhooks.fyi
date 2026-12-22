@@ -19,12 +19,12 @@ description: Learn how webhook providers use OAuth, JSON Web Tokens (JWTs), and 
   - Outside of the [OpenID Shared Signals Framework](/learn-more/standards#open-id-shared-signals-framework-ssf), each provider uses JWTs, JWKs, and OAuth in its own way
 ---
 * **Examples**
-* - [Akamai/Janrain](https://janrain-education-center.knowledgeowl.com/home/json-web-keys)
+* - [Akamai/Janrain](https://techdocs.akamai.com/identity-cloud/docs/webhooks-v3-json-web-keys-1)
   - [Brex](https://developer.brex.com/openapi/webhooks_api/#operation/listSecrets)
   - [Microsoft Graph](https://learn.microsoft.com/en-us/graph/change-notifications-with-resource-data)
   - [Plaid](https://plaid.com/docs/api/webhooks/webhook-verification/)
   - [SendGrid](https://www.twilio.com/docs/sendgrid/for-developers/tracking-events/getting-started-event-webhook-security-features)
-  - [Wix](https://devforum.wix.com/kb/en/article/about-webhooks)
+  - [Wix](https://dev.wix.com/docs/build-apps/develop-your-app/api-integrations/events-and-webhooks/about-webhooks)
 
 {% /table %}
 ---

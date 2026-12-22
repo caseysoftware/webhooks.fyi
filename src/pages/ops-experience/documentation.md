@@ -27,7 +27,7 @@ Delightful developer and ops experience starts with docs that are easy to unders
 ---
 * Human-friendly descriptions of why and how security controls work 
 * - [DocuSign](https://developers.docusign.com/platform/webhooks/connect/hmac/#how-it-works)
-  - [Calendly](https://developer.calendly.com/api-docs/ZG9jOjM2MzE2MDM4-webhook-signatures)
+  - [Calendly](https://developer.calendly.com/docs/webhooks/overview#verify-the-signature)
 ---
 * The journey (steps) for receiving, validating, and processing webhook events
 * - [Shopify](https://shopify.dev/apps/webhooks/configuration/https#step-1-register-an-endpoint)
@@ -55,8 +55,8 @@ Delightful developer and ops experience starts with docs that are easy to unders
   - [Shopify](https://shopify.dev/docs/api/shopify-cli/app/app-webhook-trigger)
 ---
 * Information that can enable compensatory controls, such as list of IPs for firewall rules
-* - [Brex](https://developer.brex.com/docs/webhooks/#ip-whitelisting)
-  - [Castle](https://docs.castle.io/docs/subscribe-to-webhooks#allowlisting-castle-ips)
+* - [Brex](https://developer.brex.com/guides/webhooks#ip-whitelisting)
+  - [Castle](https://castle.io/docs/webhooks#allowlisting-castle-ips)
 {% /table %}
 
 

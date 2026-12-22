@@ -60,7 +60,7 @@ Every webhook provider has to answer the same questions: how long will it wait f
 ---
 * Mailgun
 * —
-* [Over 8 hours](https://documentation.mailgun.com/docs/mailgun/user-manual/events/webhooks) (5m, 10m, 15m, 1h, 2h, 4h)
+* [Over 8 hours](https://documentation.mailgun.com/docs/mailgun/user-manual/webhooks/webhook-retries) (5m, 10m, 15m, 1h, 2h, 4h)
 * —
 ---
 * PayPal

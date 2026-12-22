@@ -85,7 +85,7 @@ The most robust defense is making the handler itself idempotent: set an order's 
 
 ## Event IDs and replay prevention
 
-Unique IDs also strengthen [replay prevention](/security/replay-prevention). A signed timestamp limits how long a captured request is useful; remembering processed IDs rejects a replay even inside that window. GitHub recommends `X-GitHub-Delivery` for exactly this purpose, and Mailgun suggests [caching the `token`](https://documentation.mailgun.com/docs/mailgun/user-manual/events/webhooks) sent with each webhook and rejecting reuse.
+Unique IDs also strengthen [replay prevention](/security/replay-prevention). A signed timestamp limits how long a captured request is useful; remembering processed IDs rejects a replay even inside that window. GitHub recommends `X-GitHub-Delivery` for exactly this purpose, and Mailgun suggests [caching the `token`](https://documentation.mailgun.com/docs/mailgun/user-manual/webhooks/securing-webhooks) sent with each webhook and rejecting reuse.
 
 ## Recommendations for providers
 
