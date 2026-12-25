@@ -32,8 +32,8 @@ Each column links to the topic it measures. **Hash Algorithm** and **Encode** de
   {% webhook-entry provider="ConfigCat" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="✅" link="https://configcat.com/docs/advanced/notifications-webhooks/#verifying-webhook-requests" /%}
   {% webhook-entry provider="Contentful" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://www.contentful.com/developers/docs/concepts/webhooks/" /%}
   {% webhook-entry provider="Convoy" hash="sha256" encode="base64" rotation="❌" versioning="❌" timestamp="✅" link="https://getconvoy.io/docs/manual/sources#http-ingestion" /%}
-  {% webhook-entry provider="Discord" hash="ed25519" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://docs.discord.com/developers/interactions/overview" /%}
   {% webhook-entry provider="DeedArc" hash="sha256" encode="hex" rotation="✅" versioning="✅" timestamp="✅" link="https://deedarc.com/webhooks/" /%}
+  {% webhook-entry provider="Discord" hash="ed25519" encode="hex" rotation="❌" versioning="❌" timestamp="✅" link="https://docs.discord.com/developers/interactions/overview" /%}
   {% webhook-entry provider="DocuSign" hash="sha256" encode="base64" rotation="✅" versioning="✅" timestamp="❌" link="https://developers.docusign.com/platform/webhooks/connect/hmac/" /%}
   {% webhook-entry provider="Dropbox" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://www.dropbox.com/developers/reference/webhooks" /%}
   {% webhook-entry provider="Facebook Graph API" hash="sha256" encode="hex" rotation="❌" versioning="❌" timestamp="❌" link="https://developers.facebook.com/docs/graph-api/webhooks/getting-started" /%}
